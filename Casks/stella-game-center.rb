@@ -1,9 +1,9 @@
 cask "stella-game-center" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.20.0"
-  sha256 arm:   "67cbc41e0228ec6bdcb3ca230673cf833e73c372bacb87c694ad36b7ce4209be",
-         intel: "f5f457fdc4caf6fb10db57c8196fc31a833e6bdb9f5a1d24534767a880a29ac3"
+  version "1.21.0"
+  sha256 arm:   "6f24febabafba493fd9199d415ea1bb522bf8fa0d30b1dd91113567e019f0da9",
+         intel: "a2d734738b85ffd8ce3687a7b01442986726a3dd754725411e1a855f46787ca6"
 
   url "https://github.com/lucadj77/stella/releases/download/v#{version}/Stella-#{version}-mac-#{arch}.dmg"
   name "Stella"
